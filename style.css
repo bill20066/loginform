@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(/ai.jpg);
+    backdrop-filter: blur(3px);
+}
+
+form{
+    width: 20rem;
+    height: 30rem;
+    max-width: 500px;
+    background-color: rgba(14, 45, 221, 0.397);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* padding: 50px 44px; */
+    gap: 10px;
+    box-shadow: rgba(0, 0, 0, 0.411) 5px 0px 20px ;
+}
+
+form input{
+    padding: 12px 14px;
+    font-size: 16px;
+    color: black;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    
+}
+
+form input::placeholder{
+    font-weight: light;
+    font-size: small;
+}
+
+
+form h1{
+    height: 50px;
+    display: flex;
+    position: relative;
+    font-weight: 600;
+}
+
+.forgotpassword{
+    color: black;
+    text-decoration: none;
+    display: flex;
+    columns: none;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+.login-button{
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 16px;
+    background-color: rgb(1, 184, 1);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+.login-button:hover{
+    background-color: rgb(132, 197, 3);
+    box-shadow: rgba(0, 0, 0, 0.527) 3px 5px 12px ;
+    color: black;
+    transition: ease-in-out 1.5s;
+}
+
+.or{
+    color: rgb(22, 22, 22);
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+button{
+    font-size: medium;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 8px;
+    
+}
+
+#buttonfb{
+    background-color: rgb(0, 0, 194);
+    color: white;
+}
+
+#buttoninsta{
+    background-color: rgba(252, 46, 80, 0.952);
+    color: white;
+}
+
+/* .option2{
+    display: flex;
+    flex-direction: row;
+
+    i created this to know if i can center the buttons... 
+    they their current positon depends on the length of the texts
+    it contains
+} */
+
+p a{
+    text-decoration: none;
+    color: white;
+}
+
+p a:hover{
+    color: blue;
+
+}
